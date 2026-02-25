@@ -1,0 +1,14 @@
+{
+    "mcpServers": {
+        "unrealMCP": {
+            "command": "uv",
+            "args": [
+                "--directory",
+                "c:/Users/15989/Desktop/unreal-engine-mcp-main/Python",
+                "run",
+                "unreal_mcp_server_advanced.py"
+            ],
+            "description": "Unreal Engine MCP Server for AI-powered world building and Blueprint programming"
+        }
+    }
+}
