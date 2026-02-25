@@ -317,13 +317,6 @@ graph TB
 
 ## Community & Support
 
-**Join our community and get help building amazing worlds!**
-
-### Connect With Us
-- **YouTube**: [youtube.com/@flopperam](https://youtube.com/@flopperam) - Tutorials, showcases, and development updates
-- **Discord**: [discord.gg/8yr1RBv](https://discord.gg/3KNkke3rnH) - Get help, share creations, and discuss the plugin
-- **Twitter/X**: [twitter.com/Flopperam](https://twitter.com/Flopperam) - Latest news and quick updates  
-- **TikTok**: [tiktok.com/@flopperam](https://tiktok.com/@flopperam) - Quick tips and amazing builds
 
 ### Get Help & Share
 - **Setup Issues?** Check our [Debugging & Troubleshooting Guide](DEBUGGING.md) first
